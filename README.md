@@ -5,3 +5,10 @@
 4. Run:
    pip install -r requirements.txt
    streamlit run app.py
+## Saved Models & Submission Bundle
+Due to GitHub file size limits, the trained models and submission archive are attached to the release rather than committed directly to the repository:
+
+- **Release:** [v1.0 Models & Bundle](https://github.com/RanaYasser-AI/NLP/releases)
+- **Contents:** `rnn_model.keras`, `lstm_model.keras`, `keras_tokenizer.pkl`, `label_encoder.pkl`, `sequence_config.json`, and `NLP_Assignment_Submission.zip`
+
+After downloading, extract the files into `saved_models/` next to `app.py` before running Streamlit.
